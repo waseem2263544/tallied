@@ -1,0 +1,36 @@
+{
+  "_comment": "Sample FBR Digital Invoicing payload (B2B taxable supply at standard 18% rate). See https://tallied.pk/blog/fbr-digital-invoicing.html for field documentation.",
+  "invoiceType": "Sale Invoice",
+  "invoiceDate": "2026-05-16",
+  "sellerNTNCNIC": "1234567",
+  "sellerBusinessName": "Acme Trading (Pvt) Ltd",
+  "sellerProvince": "Punjab",
+  "sellerAddress": "Plot 12, Lahore",
+  "buyerNTNCNIC": "7654321",
+  "buyerBusinessName": "Beta Industries (Pvt) Ltd",
+  "buyerProvince": "Sindh",
+  "buyerAddress": "Industrial Area, Karachi",
+  "buyerRegistrationType": "Registered",
+  "invoiceRefNo": "ACM-2026-0001",
+  "items": [
+    {
+      "hsCode": "1234.5678",
+      "productDescription": "Industrial pump model X-200",
+      "rate": "18%",
+      "uoM": "Numbers, pieces, units",
+      "quantity": 5,
+      "totalValues": 50000,
+      "valueSalesExcludingST": 42372.88,
+      "fixedNotifiedValueOrRetailPrice": 0,
+      "salesTaxApplicable": 7627.12,
+      "salesTaxWithheldAtSource": 0,
+      "extraTax": 0,
+      "furtherTax": 0,
+      "sroScheduleNo": "",
+      "fedPayable": 0,
+      "discount": 0,
+      "saleType": "Goods at Standard Rate (default)",
+      "sroItemSerialNo": ""
+    }
+  ]
+}
